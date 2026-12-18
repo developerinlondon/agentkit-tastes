@@ -20,6 +20,8 @@ genuine exception from a violation.
 | `review-gates-the-merge`          | `require` | The review returns before the merge, never alongside it                |
 | `suspect-the-instrument`          | `require` | A suspiciously clean probe is broken more often than the code is right |
 | `terse-merge-requests`            | `prefer`  | Short, point-form descriptions, commits and changelog entries          |
+| `ui-baseline`                     | `require` | What every app screen offers before it is called done                  |
+| `ui-foundation`                   | `require` | One token file, a literal lint, shared states, a11y as a failing test  |
 
 ## Subscribing
 
