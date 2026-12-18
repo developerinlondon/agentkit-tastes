@@ -44,3 +44,6 @@ state components does not, and it costs little when it exists before the screens
 
 Not implied: a framework. Every item works in plain HTML/JS. When a project lacks the token file,
 the lint or the shared states, building them is the first slice of its UI work.
+
+Re-read with `ui-baseline` before starting and before finishing app UI work (not static doc
+pages).
